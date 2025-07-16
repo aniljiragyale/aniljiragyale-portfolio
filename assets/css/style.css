@@ -455,11 +455,14 @@ body {
 
 .skills .section-subtitle {
   text-align: center;
-  color: #38bdf8;
-  font-weight: 600;
-  font-size: 1rem;
-  letter-spacing: 1px;
-  margin-bottom: 10px;
+   color: var(--minion-yellow);
+    font-family: var(--ff-barlow);
+    font-size: var(--fs-4);
+    text-align: center;
+  font-weight: var(--fw-600);
+  font-weight: bold;
+
+
 }
 
 .skills .section-text {
@@ -1331,4 +1334,100 @@ input[type="submit"]:focus {
   font-size: 1.4rem;   /* increased from 1.25rem */
   color: #cbd5e1;
   line-height: 1.8;   /* slightly increased line height */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ====== Updated CSS for Skills Section with Responsive Design ====== */
+.section.skills {
+  padding: 60px 0;
+  background: #f9f9f9;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.skills-item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 200px;
+}
+
+.skills-item:hover {
+  transform: translateY(-5px);
+}
+
+.skills-title {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.colored-icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.fab.fa-java { color: #f89820; }
+.fab.fa-python { color: #3776AB; }
+.fab.fa-react { color: #61DAFB; }
+.fab.fa-html5 { color: #e34c26; }
+.fab.fa-css3-alt { color: #264de4; }
+.fab.fa-js { color: #f7df1e; }
+.fas.fa-leaf { color: #6db33f; }
+.fas.fa-database { color: #4DB33D; }
+.fab.fa-node-js { color: #3C873A; }
+.fab.fa-git-alt { color: #f1502f; }
+.fas.fa-tools { color: #5e35b1; }
+
+/* ===== Responsive Media Queries ===== */
+@media (max-width: 768px) {
+  .skills-title {
+    font-size: 16px;
+  }
+  .colored-icon {
+    font-size: 36px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .skills-title {
+    font-size: 14px;
+  }
+
+  .colored-icon {
+    font-size: 32px;
+  }
+
+  .skills-list {
+    grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+  }
 }
