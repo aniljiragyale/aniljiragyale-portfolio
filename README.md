@@ -1,58 +1,45 @@
-<<<<<<< HEAD
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/portfolio)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/portfolio?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/SAu7e09vXoQ?style=social)](https://youtu.be/SAu7e09vXoQ)
+# 💼 Anil Channappa Jiragyale – Portfolio Website
 
-  <br />
-  <br />
+Welcome to my personal portfolio website!  
+Built with HTML, CSS, JavaScript, and deployed using **Vercel**.
 
-  <h2 align="center">Personal Portfolio Website</h2>
+🔗 **Live Site**: [portfolio-anil-gamma.vercel.app](https://portfolio-anil-gamma.vercel.app)
 
-  Fully responsive personal portfolio website, <br />Responsive for all devices, built using HTML, CSS, and JavaScript.
+## 🧑‍💻 About Me
 
-  <a href="https://codewithsadee.github.io/portfolio/"><strong>➥ Live Demo</strong></a>
+I am a passionate **Full Stack Web Developer** and **Computer Science Engineer** from Bangalore, India.  
+Currently working on MERN Stack, DevOps, and Data Science with Python. I have hands-on experience in designing user-friendly frontends and robust backend systems.
 
-</div>
+- 🔭 Currently working at GSK as an Apprentice
+- 🌱 Skilled in Java, React, Node.js, Python, SQL
+- 🚀 Building responsive and performance-optimized applications
 
-<br />
+## 🚀 Projects Included
 
-### Demo Screeshots
+- 🦠 **COVID‑19 Spread Predictor** – ML-based web app to predict the risk of spread (85% accuracy)
+- ✈️ **Airline Reservation System** – Built using Java & MySQL
+- 🛒 **Trend Mart** – Ecommerce platform (MERN Stack)
+- 📅 **Reminder App** – Flutter + Dart-based daily scheduler
 
-![Portfolio Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+Explore more on my [GitHub Profile](https://github.com/anil-jira)!
 
-### Prerequisites
+## 🛠️ Tech Stack
 
-Before you begin, ensure you have met the following requirements:
+**Frontend**: HTML, CSS, JavaScript, React  
+**Backend**: Node.js, Express.js, PHP  
+**Database**: MySQL, MongoDB  
+**DevOps**: Git, Vercel, Docker (basics)  
+**Others**: Firebase, Python (ML), Flutter
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+## 📩 Contact
 
-### Run Locally
+Feel free to connect with me:
 
-To run **Portfolio** locally, run this command on your git bash:
+- 📧 Email: aniljiragyale213@gmail.com  
+- 🔗 LinkedIn: [linkedin.com/in/anil-jiragyale](https://www.linkedin.com/in/anil-jiragyale)
 
-Linux and macOS:
+---
 
-```bash
-sudo git clone https://github.com/codewithsadee/portfolio.git
-```
+Thanks for visiting my portfolio! ⭐  
+If you like it, give it a ⭐ on GitHub and feel free to fork!
 
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/portfolio.git
-```
-
-### Contact
-
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
-
-### License
-
-This project is **free to use** and does not contains any license.
-=======
-# Portfolio-Anil
->>>>>>> eda616a573e12e2fcd34dc1e69adaaae7c992e78
