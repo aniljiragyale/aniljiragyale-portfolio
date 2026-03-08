@@ -1,0 +1,192 @@
+/* ── GLOBAL STYLES ── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Syne:wght@700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* ── NEW PALETTE: Deep Navy + Violet + Amber ── */
+  --cream:   #f0f0ff;          /* cool lavender-white bg */
+  --warm:    #e8e8f8;          /* soft periwinkle sections */
+  --card:    #ffffff;
+  --border:  #d4d4f0;
+  --ink:     #0d0d2b;          /* deep navy almost-black */
+  --muted:   #6b6b9a;
+  --muted2:  #9898c0;
+
+  /* Brand — Electric Violet */
+  --accent:  #7c3aed;          /* vivid violet */
+  --accent-lt: #9f67ff;
+  --accent-dk: #5b21b6;
+  --accent-glow: rgba(124, 58, 237, 0.20);
+
+  /* Supporting */
+  --accent2: #f59e0b;          /* warm amber */
+  --gold:    #f59e0b;
+  --green:   #10b981;          /* emerald */
+  --rose:    #f43f5e;
+
+  /* Gradients */
+  --grad-accent: linear-gradient(135deg, #7c3aed 0%, #9f67ff 50%, #f59e0b 100%);
+  --grad-hero:   linear-gradient(135deg, #0d0d2b 0%, #1a1040 60%, #0d0d2b 100%);
+
+  /* Shadows */
+  --shadow-sm:  0 2px 12px rgba(13,13,43,0.08);
+  --shadow-md:  0 8px 32px rgba(13,13,43,0.12);
+  --shadow-lg:  0 20px 60px rgba(13,13,43,0.16);
+  --shadow-accent: 0 8px 32px rgba(124,58,237,0.30);
+
+  --radius: 16px;
+  --tr: 0.28s cubic-bezier(0.4,0,0.2,1);
+  --tr-spring: 0.4s cubic-bezier(0.34,1.56,0.64,1);
+}
+
+html { scroll-behavior: smooth; font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  line-height: 1.65;
+}
+
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+
+::selection {
+  background: rgba(124,58,237,0.18);
+  color: var(--accent-dk);
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #7c3aed, #f59e0b);
+  border-radius: 4px;
+}
+
+/* ── SECTION ── */
+.section { padding: 90px 0; position: relative; z-index: 1; }
+.section.alt { background: var(--warm); }
+.container { max-width: 1160px; margin: 0 auto; padding: 0 60px; }
+
+/* ── SEC LABEL ── */
+.sec-label {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 12px;
+}
+.sec-label::before {
+  content: '';
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+  animation: lbl-pulse 2.5s ease-in-out infinite;
+}
+.sec-label::after {
+  content: '';
+  width: 36px; height: 1.5px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+@keyframes lbl-pulse {
+  0%,100% { box-shadow: 0 0 0 3px var(--accent-glow); }
+  50%      { box-shadow: 0 0 0 8px transparent; }
+}
+
+/* ── SEC TITLE ── */
+.sec-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 900; letter-spacing: -1.5px; line-height: 1.08; margin-bottom: 12px;
+  color: var(--ink);
+}
+.sec-title span {
+  color: var(--accent);
+  font-style: italic;
+  position: relative; display: inline-block;
+}
+/* Glowing underline on accent word */
+.sec-title span::after {
+  content: '';
+  position: absolute; bottom: -3px; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(124,58,237,0.4);
+}
+
+.sec-sub {
+  font-size: 0.97rem; color: var(--muted); max-width: 580px;
+  line-height: 1.85; margin-bottom: 52px; font-weight: 300;
+}
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 28px; border-radius: 40px; font-weight: 600;
+  font-size: 0.9rem; transition: all var(--tr-spring);
+  cursor: pointer; border: none; font-family: 'DM Sans', sans-serif;
+  position: relative; overflow: hidden;
+}
+/* shimmer sweep */
+.btn::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.28) 50%, transparent 60%);
+  transform: translateX(-100%); transition: transform 0.55s ease;
+}
+.btn:hover::after { transform: translateX(100%); }
+
+.btn-filled {
+  background: var(--grad-accent);
+  color: #fff;
+  box-shadow: var(--shadow-accent);
+}
+.btn-filled:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(124,58,237,0.38);
+}
+
+.btn-outlined {
+  background: transparent;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+}
+.btn-outlined:hover {
+  background: var(--ink);
+  color: var(--cream);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ── REVEAL ANIMATIONS ── */
+.reveal {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 0.68s cubic-bezier(0.4,0,0.2,1),
+              transform 0.68s cubic-bezier(0.4,0,0.2,1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.d1 { transition-delay: 0.08s; }
+.d2 { transition-delay: 0.16s; }
+.d3 { transition-delay: 0.24s; }
+.d4 { transition-delay: 0.32s; }
+
+/* ── BACK TO TOP ── */
+.back-top {
+  position: fixed; bottom: 28px; right: 28px; z-index: 999;
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--grad-accent);
+  color: #fff; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; font-size: 1.05rem;
+  box-shadow: var(--shadow-accent);
+  transition: all var(--tr-spring);
+  opacity: 0; pointer-events: none;
+  transform: translateY(10px) scale(0.8);
+}
+.back-top.show { opacity: 1; pointer-events: all; transform: translateY(0) scale(1); }
+.back-top:hover { transform: translateY(-4px) scale(1.12); box-shadow: 0 16px 40px rgba(124,58,237,0.4); }
+
+@media(max-width: 768px) {
+  .container { padding: 0 24px; }
+  .section { padding: 60px 0; }
+}
