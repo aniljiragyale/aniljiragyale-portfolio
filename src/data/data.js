@@ -229,3 +229,172 @@ export const CONTACT = {
     publicKey:  'EfFovMSVNZE-iwywJ',
   },
 };
+
+// Blog Posts Data
+export const BLOG_POSTS = [
+  {
+    id: 1,
+    title: 'Getting Started with LLM & RAG Pipelines',
+    excerpt: 'Learn how to build enterprise-grade LLM applications with Retrieval-Augmented Generation (RAG) for accurate, context-aware responses.',
+    content: `Large Language Models (LLMs) have revolutionized AI. But standalone LLMs hallucinate and lack domain knowledge. Enter RAG (Retrieval-Augmented Generation).
+
+RAG works by:
+1. Retrieving relevant documents from your knowledge base
+2. Passing them as context to the LLM
+3. Generating accurate, source-backed responses
+
+In my work at GSK GCC, I built RAG pipelines for enterprise data queries. Here's what I learned:
+
+- Use vector databases (Pinecone, Weaviate) for efficient retrieval
+- Chunk your documents smartly (context length matters!)
+- Implement guardrails to prevent hallucinations
+- Monitor accuracy with proper metrics
+
+The result? 30% improvement in query accuracy and user trust.
+
+Building RAG systems isn't hard once you understand the flow. Start simple, iterate, measure.`,
+    author: 'Anil Jiragyale',
+    date: '2024-12-15',
+    category: 'AI/ML',
+    tags: ['LLM', 'RAG', 'Python', 'FastAPI'],
+    status: 'published',
+  },
+  {
+    id: 2,
+    title: 'Full Stack Development: From React to FastAPI',
+    excerpt: 'A complete guide to building scalable applications using React frontend with FastAPI backend.',
+    content: `Full-stack development means handling both frontend and backend. Here's my architecture:
+
+Frontend: React.js
+- Component-based UI
+- State management with hooks
+- REST API integration
+- Modern CSS (Flexbox/Grid)
+
+Backend: FastAPI
+- Lightning-fast ASGI server
+- Automatic API documentation (Swagger)
+- Built-in data validation
+- Async/await support
+
+Database: MySQL/MongoDB
+- Relational: MySQL for structured data
+- NoSQL: MongoDB for flexibility
+
+DevOps: Docker + CI/CD
+- Containerize your app
+- Automate deployments with Jenkins
+- Scale horizontally
+
+Pro tips:
+1. Design APIs before building
+2. Validate on both frontend AND backend
+3. Use environment variables for secrets
+4. Monitor performance in production
+
+Start with a simple CRUD app. Master the fundamentals. Then scale.`,
+    author: 'Anil Jiragyale',
+    date: '2024-11-20',
+    category: 'Web Development',
+    tags: ['React', 'FastAPI', 'Full Stack', 'DevOps'],
+    status: 'published',
+  },
+  {
+    id: 3,
+    title: 'Data Validation at Scale: Building Intelligent Systems',
+    excerpt: 'How to implement AI-driven data validation to ensure data quality in enterprise environments.',
+    content: `Data is the new oil. But bad data? That's toxic.
+
+At GSK, I built intelligent validation systems combining:
+- Rule-based validation (business logic)
+- AI-driven recommendations (ML models)
+- Schema enforcement (structured data)
+
+The challenge: Manual validation doesn't scale.
+
+The solution: Smart validation pipelines.
+
+My approach:
+1. Schema definition (what data looks like)
+2. Rule evaluation (does it follow rules?)
+3. ML scoring (is it anomalous?)
+4. Human review (when in doubt)
+5. Automated correction (when confident)
+
+Technologies:
+- Pydantic for schema validation
+- NumPy/Pandas for data analysis
+- TensorFlow for anomaly detection
+- REST APIs for integration
+
+Results:
+- 40% reduction in manual review time
+- 99.5% data accuracy
+- Faster decision making
+
+Key lesson: Combine classical rules with ML. Rules catch most issues. ML catches edge cases.`,
+    author: 'Anil Jiragyale',
+    date: '2024-10-30',
+    category: 'Data Engineering',
+    tags: ['Data Quality', 'ML', 'Python', 'Enterprise'],
+    status: 'published',
+  },
+  {
+    id: 4,
+    title: 'My Journey: From Engineering Grad to AI Engineer',
+    excerpt: 'Personal story of how I transitioned from academics to working on real-world AI systems at GSK.',
+    content: `Five years ago, I was a confused engineering student wondering what career meant.
+
+Flash forward to today: I'm building AI systems at one of the world's largest pharmaceutical companies.
+
+This is my story.
+
+The journey:
+- 2020: Graduated with Engineering degree
+- 2020-2022: Struggled with direction
+- 2022: Decided to invest in myself (Tap Academy training)
+- 2023: AI/ML internship (AIRobosoft)
+- 2024: Full-stack training completion
+- 2024-2025: Production AI work at GSK
+
+What I learned:
+1. Projects > Certifications
+   - Build things. Real things.
+   - Show your work on GitHub
+   - Let code speak louder than words
+
+2. Consistency > Intensity
+   - Small daily progress beats cramming
+   - Learn in public
+   - Write about what you learn
+
+3. Adapt > Stick
+   - The tech industry evolves fast
+   - Being rigid is death
+   - Embrace change, learn new skills
+
+4. Fundamentals > Frameworks
+   - Trends come and go
+   - Algorithms, design patterns, system thinking = timeless
+   - Master them first
+
+To aspiring engineers:
+- Start building NOW
+- Don't wait for "perfect timing"
+- Fail fast, learn faster
+- Your future self will thank you
+
+Still learning. Still growing. Still hungry.`,
+    author: 'Anil Jiragyale',
+    date: '2024-09-15',
+    category: 'Personal',
+    tags: ['Career', 'Learning', 'Growth', 'Engineering'],
+    status: 'published',
+  },
+];
+
+// Admin Portal Credentials (Hardcoded)
+export const ADMIN_CREDENTIALS = {
+  username: 'admin',
+  password: 'admin123',
+};

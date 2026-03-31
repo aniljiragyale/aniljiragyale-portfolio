@@ -1,9 +1,15 @@
 import React, { useState, useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import { Marquee, About, Skills, Experience, Projects, Education, Contact, Footer } from './components/Sections';
+import BlogPage from './components/BlogPage';
+import BlogPost from './components/BlogPost';
+import AdminLogin from './components/AdminLogin';
+import AdminDashboard from './components/AdminDashboard';
 
-export default function App() {
+// Home Page Component
+function HomePage() {
   const [showTop, setShowTop] = useState(false);
 
   useEffect(() => {
@@ -30,5 +36,49 @@ export default function App() {
         aria-label="Back to top"
       >↑</button>
     </>
+  );
+}
+
+// Main Layout with Navigation
+function MainLayout({ children }) {
+  return (
+    <>
+      <Navbar />
+      {children}
+      <Footer />
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <Router>
+      <Routes>
+        {/* Home Page */}
+        <Route path="/" element={<HomePage />} />
+
+        {/* Blog Pages */}
+        <Route
+          path="/blog"
+          element={
+            <MainLayout>
+              <BlogPage />
+            </MainLayout>
+          }
+        />
+        <Route
+          path="/blog/:id"
+          element={
+            <MainLayout>
+              <BlogPost />
+            </MainLayout>
+          }
+        />
+
+        {/* Admin Pages */}
+        <Route path="/admin" element={<AdminLogin />} />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
+      </Routes>
+    </Router>
   );
 }

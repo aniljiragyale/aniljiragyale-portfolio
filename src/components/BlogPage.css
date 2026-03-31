@@ -1,0 +1,224 @@
+/* ════════════════════════════════════
+   BLOG PAGE STYLES – UNIFIED DESIGN
+════════════════════════════════════ */
+.blog-section {
+  padding: 68px 60px 90px;
+  background: #fdf9f3;
+  min-height: 100vh;
+}
+
+.blog-section .container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.section-header-blog {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.section-header-blog h2 {
+  font-size: clamp(2.2rem, 3.5vw, 2.8rem);
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  color: #1c1c2e;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.section-header-blog p {
+  font-size: 1rem;
+  color: #7a7a8c;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Category Filters */
+.blog-filters {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 52px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border: 1.5px solid #e8e2d9;
+  background: transparent;
+  color: #1c1c2e;
+  border-radius: 36px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all 0.28s;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.filter-btn:hover {
+  background: rgba(232, 84, 26, 0.07);
+  border-color: #e8541a;
+  color: #e8541a;
+}
+
+.filter-btn.active {
+  background: #e8541a;
+  color: #fff;
+  border-color: #e8541a;
+  box-shadow: 0 4px 16px rgba(232, 84, 26, 0.28);
+}
+
+/* Blog Grid */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 32px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid #e8e2d9;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  transition: all 0.28s;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.10);
+  border-color: rgba(232, 84, 26, 0.2);
+}
+
+.blog-card-content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.blog-meta {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+}
+
+.blog-category {
+  background: rgba(232, 84, 26, 0.10);
+  color: #e8541a;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.blog-date {
+  color: #a0a0b0;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.blog-title {
+  font-size: 1.35rem;
+  font-family: 'Playfair Display', serif;
+  color: #1c1c2e;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.blog-excerpt {
+  color: #7a7a8c;
+  line-height: 1.72;
+  margin-bottom: 20px;
+  flex-grow: 1;
+  font-size: 0.92rem;
+}
+
+.blog-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #f7f2e8;
+  color: #7a7a8c;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid #e8e2d9;
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  background: #e8541a;
+  color: #fff;
+  border-color: #e8541a;
+}
+
+.read-more-btn {
+  align-self: flex-start;
+  padding: 11px 24px;
+  background: #e8541a;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all 0.28s;
+  font-family: 'DM Sans', sans-serif;
+  box-shadow: 0 4px 16px rgba(232, 84, 26, 0.25);
+}
+
+.read-more-btn:hover {
+  background: #c9430f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232, 84, 26, 0.35);
+}
+
+.no-posts {
+  text-align: center;
+  padding: 80px 20px;
+  color: #a0a0b0;
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .blog-section {
+    padding: 68px 40px 80px;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-section {
+    padding: 60px 20px 70px;
+  }
+
+  .section-header-blog h2 {
+    font-size: 2rem;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .blog-card-content {
+    padding: 24px;
+  }
+}
